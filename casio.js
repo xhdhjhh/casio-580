@@ -1,4 +1,3 @@
-
 (()=>{
 const id='c580-full',old=document.getElementById(id);
 if(old){old.remove();return;}
